@@ -1,0 +1,122 @@
+body{
+    background-image: linear-gradient(to bottom right, rgb(241, 44, 176), rgb(124, 19, 129), rgb(43, 8, 118), rgb(8, 8, 116));
+    background-repeat: no-repeat;
+    height: 580px;
+}
+
+img{
+    width: 40px;
+    height: 40px;
+}
+.navbar{
+    display: flex;
+    margin-top: 50px;
+    margin-left: 90px;
+}
+
+h1{
+    color: rgb(234, 231, 231);
+    font-size: 20px;
+    font-family: Arial;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+    color: white;
+    font-size: 13px;
+    font-family: Arial;
+    font-weight: bold;
+    margin-left: 370px;
+    margin-top: 20px;
+    
+}
+li{
+    padding-left: 40px;
+}
+.section{
+    text-align: right;
+     margin-top: 50px;
+     margin-right: 130px;
+}
+#text1{
+    color: white;
+    font-family: Arial;
+    font-size: 50px;
+    font-weight: bold;
+}
+#text2{
+    color:  rgb(234, 230, 230);
+    font-family: "Roboto Flex", sans-serif;
+    font-size: 40px;
+    margin-top: -40px;
+    letter-spacing: 30px;
+    margin-right: -35px;
+    font-weight: 200;
+}
+hr{
+    width: 230px;
+    margin-left: 840px;
+}
+p{
+     color:  rgb(234, 230, 230);
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 8;
+    margin-top: 50px;
+   line-height: 1.2;
+}
+button{
+    color: rgb(234, 230, 230);
+    background-color: rgb(182, 42, 207);
+    border: none;
+    margin-top: 30px;
+    font-size: 15px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 15;
+    padding: 15px 25px 15px 25px;
+    border-radius: 5%;
+}
+button:hover{
+    cursor: pointer;
+    font-size: 18px;
+    color: rgb(20, 20, 21);
+}
+
+#para{
+     color:  rgb(234, 230, 230);
+    text-align: center;
+     font-size: 14px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-weight: 8;
+}
+.picture{
+    margin-top: -520px;
+    margin-left: 20px;
+   
+}
+#pic{
+    width: 600px;
+    height: 500px;
+    
+}
+#sign{
+    color: rgb(155, 10, 155);
+    background-color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+   padding: 1px 10px 1px 10px;
+   
+}
+#sign:hover{
+    cursor: pointer;
+    font-size: 15px;
+    background-color: rgb(243, 89, 243);
+}
+.nav:hover{
+     cursor: pointer;
+    font-size: 15px;
+    color:  rgb(243, 89, 243);
+}
+
